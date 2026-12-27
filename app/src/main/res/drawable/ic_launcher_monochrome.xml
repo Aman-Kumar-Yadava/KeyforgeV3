@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Chamfered Keycap Frame + Reticle + Cursor Monochrome Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M36,24 L72,24 L84,36 L84,72 L72,84 L36,84 L24,72 L24,36 Z M38.2,29 L69.8,29 L79,38.2 L79,69.8 L69.8,79 L38.2,79 L29,69.8 L29,38.2 Z" />
+
+    <!-- Reticle Ticks -->
+    <path
+        android:pathData="M54,31.5 L54,37.5 M54,65.5 L54,71.5 M34,51.5 L40,51.5 M68,51.5 L74,51.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+
+    <!-- Pointer Cursor Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44.5,38.5 L44.5,62 L51,56.3 L55.2,65 L59.2,63.1 L55,54.5 L64.5,54.2 Z" />
+</vector>
